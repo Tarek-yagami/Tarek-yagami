@@ -21,14 +21,18 @@ I'm an AI Engineer building production LLM and RAG systems that turn AI research
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white "Java")](https://www.java.com/)
 [![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white "C / C++")](https://isocpp.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black "JavaScript")](https://developer.mozilla.org/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white "TypeScript")](https://www.typescriptlang.org/)
 [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white "PHP")](https://www.php.net/)
 [![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white "R")](https://www.r-project.org/)
 
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white "React")](https://react.dev/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white "Next.js")](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white "FastAPI")](https://fastapi.tiangolo.com/)
 [![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white "Flask")](https://flask.palletsprojects.com/)
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white "Laravel")](https://laravel.com/)
 
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white "PostgreSQL")](https://www.postgresql.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white "Supabase")](https://supabase.com/)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white "MySQL")](https://www.mysql.com/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white "MongoDB")](https://www.mongodb.com/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white "Docker")](https://www.docker.com/)
@@ -48,14 +52,27 @@ I'm an AI Engineer building production LLM and RAG systems that turn AI research
 
 🕸️ **[codebase-knowledge-graph](https://github.com/Tarek-yagami/codebase-knowledge-graph)**: turns a codebase into an explorable 3D knowledge graph + MCP server
 
+🧪 **[Retrieval-ablation](https://github.com/Tarek-yagami/Retrieval-ablation)**: benchmark of RAG retrieval strategies on three BEIR datasets ([live demo](https://retrieval-ablation.streamlit.app/))
+
 ☀️ **[algeria-solar-wind-potential](https://github.com/Tarek-yagami/algeria-solar-wind-potential)**: data-driven study of solar/wind siting from 20 years of NASA data
+
+📐 **SCOPE** (private): the evaluation metric from my MCCSAI 2026 paper, for structured LLM outputs
+
+🩺 **Med Guardian** (private, in progress): medical document vault for patients with chronic diseases, on web and mobile
+
+### 📄 Publication
+
+**A Multi-Level Evaluation Metric for Structured LLM Output Generation**<br/>
+Tarek Benameur, Rayane Akli, Houda Oufaida<br/>
+Accepted and presented at the Mediterranean Conference on Computer Science and Artificial Intelligence (MCCSAI 2026)
 
 ### 🤝 Open source contributions
 
 | Project | Contribution | Merged PRs |
 |:--|:--|:--:|
-| 🧵 **[docling](https://github.com/docling-project/docling)** | Fixed a long-standing thread and memory leak in the PDF pipeline by reusing long-lived model threads | [#4707](https://github.com/docling-project/docling/pull/4707) |
-| 🐝 **[beeai-framework](https://github.com/i-am-bee/beeai-framework)** | Fixed a memory leak where agent runs were never released | [#1769](https://github.com/i-am-bee/beeai-framework/pull/1769) |
+| 🧵 **[docling](https://github.com/docling-project/docling)** | Fixed a long-standing thread and memory leak in the PDF pipeline, and stopped memory growing with document length | [#4707](https://github.com/docling-project/docling/pull/4707) [#4706](https://github.com/docling-project/docling/pull/4706) |
+| 🎼 **[laravel/ai](https://github.com/laravel/ai)** | Made interrupted streams raise an error across seven provider gateways, and kept model reasoning between tool calls | [#1279](https://github.com/laravel/ai/pull/1279) [#1245](https://github.com/laravel/ai/pull/1245) |
+| 🐝 **[beeai-framework](https://github.com/i-am-bee/beeai-framework)** | Fixed a memory leak where agent runs were never released, and added cleanup to the streaming middleware | [#1769](https://github.com/i-am-bee/beeai-framework/pull/1769) [#1778](https://github.com/i-am-bee/beeai-framework/pull/1778) |
 | 📏 **[open-rag-eval](https://github.com/vectara/open-rag-eval)** | Fixed golden answers being dropped when query IDs are numeric | [#165](https://github.com/vectara/open-rag-eval/pull/165) |
 
 ### 📊 GitHub stats
